@@ -1,7 +1,6 @@
-# Schedule
-
-## Jam starts: Friday 3:00pm - Theme announced
-## Jam ends: Monday 3:00pm
+Schedule
+Jam starts: Friday 3:00pm - Theme announced
+Jam ends: Monday 3:00pm
 
 ## Friday
 	Meetings: 
