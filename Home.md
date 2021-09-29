@@ -1,5 +1,4 @@
-Schedule
-Jam starts: Friday 3:00pm - Theme announced
+Jam starts: Friday 3:00pm -- 
 Jam ends: Monday 3:00pm
 
 ## Friday
